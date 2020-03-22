@@ -34,6 +34,8 @@ Bot commands start with `!bot` and then then the command. Right now the only com
 
 Once you're logged in, you will see support requests coming in as chat invitations. It looks like this:
 
+![Chat invitation](https://github.com/nomadic-labs/ocrcc-chatbox/blob/master/docs/invitation.png?raw=true)
+
 To accept a support request, click on the invitation and then click **Accept**.
 
 The chat invitation will go out to all of the facilitators who are currently online. Once one facilitator accepts the chat invitation, the other invitations will be revoked. So if you ever get an invitation notification but then when you open the app it disappears, it's because another facilitator beat you to it. 
