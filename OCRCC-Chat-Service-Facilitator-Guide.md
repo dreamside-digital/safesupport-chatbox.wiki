@@ -5,16 +5,22 @@ Your centre's program administrator will provide you with the link for you to lo
 ### Using the messaging platform on mobile
 
 If you want to use messaging platform on your phone, you can download the [Riot app](https://about.riot.im/) on your phone. There is an extra step to logging in through the Riot app, however. 
-<insert screenshot here>
+
+![Mobile app login screen](https://raw.githubusercontent.com/nomadic-labs/ocrcc-chatbox/master/docs/riot-login.jpg)
+
 When you get to the login screen, check the box for **Use custom server options (advanced)** and enter the URL for your centre's Matrix server. You can get this from you program administrator. 
 
 The layout of the Riot app will look slightly different from your centre's messaging platform, but it has all the same functionality. Don't forget to log out at the end of your shift!
 
 ## Logging in to your account
 
+![Login page](https://raw.githubusercontent.com/nomadic-labs/ocrcc-chatbox/master/docs/login-screen.png)
+
 You need a username and password to log into the messaging platform. Talk to your program administrator to find out what login credentials you should be using. 
 
 ## Facilitators Community
+
+![Facilitators Community page](https://raw.githubusercontent.com/nomadic-labs/ocrcc-chatbox/master/docs/community-page.jpg)
 
 In order to receive support requests, you need to be part of the Facilitators Community. If you're not already a member, ask your program administrator to add you. The community page is also a resource for you, it is where you can find information, links and resources from your centre. To see your community page, click on the icon on the far left panel of the page. To leave the community page, click on any of your chat rooms to go back to the chat. 
 
@@ -64,5 +70,17 @@ To get the transcript for a chat session, you can enter the command `!bot transc
 Once you leave the chatroom or log out of the platform, you won't have access to the transcript anymore so make sure you get it right when the chat is over.
 
 ## Account Settings and Preferences
+In your account settings page, you can update your account information such as email address and password. You can also set your display name, which is the name that will appear to support seekers when you join the chat. 
+
+You may also want to update your notification preferences to suit your needs; you can select which types of notifications you want to receive and how you want to receive them (audible, desktop notifications, etc.)
+
+There are also a number of display preferences you can change. The only one you should NOT change is "Enable Community Filter Panel", as that is what gives you access to the Facilitators Community.
 
 ## Troubleshooting
+If you are having issues with the messaging platform, there are a couple of things you can try:
+1. Clear the cache and restart the application
+2. If you have logged on from multiple devices, delete any previous sessions.
+3. Make sure you are still a member of the Facilitators Community
+4. Makes sure your notifications are not muted
+5. Makes sure the Help Bot is not "ignored" (look in your account settings)
+6. Try using a different browser (Chrome and Firefox are best)
