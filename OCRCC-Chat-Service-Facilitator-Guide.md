@@ -37,13 +37,13 @@ Bot commands start with `!bot` and then then the command. Right now the only com
 Once you're logged in, you will see support requests coming in as chat invitations. It looks like this:
 
 <p align="center">
-<img src="https://raw.githubusercontent.com/nomadic-labs/ocrcc-chatbox/master/docs/invitation.jpg" width="250" alt="Chat invitation" />
+<img src="https://raw.githubusercontent.com/nomadic-labs/ocrcc-chatbox/master/docs/invitation.png" width="250" alt="Chat invitation" />
 </p>
 
 To accept a support request, click on the invitation and then click **Accept**.
 
 <p align="center">
-<img src="https://raw.githubusercontent.com/nomadic-labs/ocrcc-chatbox/master/docs/accept-invitation.jpg" width="300" alt="Accept invitation screen" />
+<img src="https://raw.githubusercontent.com/nomadic-labs/ocrcc-chatbox/master/docs/accept-invitation.png" width="300" alt="Accept invitation screen" />
 </p>
 
 The chat invitation will go out to all of the facilitators who are currently online. Once one facilitator accepts the chat invitation, the other invitations will be revoked. So if you ever get an invitation notification but then when you open the app it disappears, it's because another facilitator beat you to it. 
@@ -51,7 +51,7 @@ The chat invitation will go out to all of the facilitators who are currently onl
 All of the support requests and accepted invitations are also recorded in the **Support Chat Notifications** chatroom, so you can see who is responding to each request. If you don't want to receive the notifications in this room, you can do that by clicking on the menu icon for the chatroom and setting notifications to **Mute**.
 
 <p align="center">
-<img src="https://raw.githubusercontent.com/nomadic-labs/ocrcc-chatbox/master/docs/mute-message.jpg" width="500" alt="Mute messages" />
+<img src="https://raw.githubusercontent.com/nomadic-labs/ocrcc-chatbox/master/docs/mute-message.png" width="500" alt="Mute messages" />
 </p>
 
 ## Chat Features
@@ -85,13 +85,13 @@ If you need to transfer the chat to another facilitator, you can do that by invi
 You will get a status update in the chat room when the support seeker has left the chat. You can also leave the chatroom, by clicking on the menu icon for to the chatroom and then clicking "Leave". 
 
 <p align="center">
-<img src="https://raw.githubusercontent.com/nomadic-labs/ocrcc-chatbox/master/docs/leave-room.jpg" alt="Leave room" width="500" />
+<img src="https://raw.githubusercontent.com/nomadic-labs/ocrcc-chatbox/master/docs/leave-room.png" alt="Leave room" width="500" />
 </p>
 
 After you leave the room, it will still appear in your "Historical" section, under the "Rooms" section. To delete the chat history, click on the menu icon for the room and click "Forget". 
 
 <p align="center">
-<img src="https://raw.githubusercontent.com/nomadic-labs/ocrcc-chatbox/master/docs/forget-room.jpg" alt="Forget room" width="500" />
+<img src="https://raw.githubusercontent.com/nomadic-labs/ocrcc-chatbox/master/docs/forget-room.png" alt="Forget room" width="500" />
 </p>
 
 ### Get the transcript
@@ -103,7 +103,7 @@ Once you leave the chatroom or log out of the platform, you won't have access to
 ## Account Settings and Preferences
 
 <p align="center">
-<img src="https://raw.githubusercontent.com/nomadic-labs/ocrcc-chatbox/master/docs/account-settings.jpg" alt="Account settings" width="400" />
+<img src="https://raw.githubusercontent.com/nomadic-labs/ocrcc-chatbox/master/docs/account-settings.png" alt="Account settings" width="400" />
 </p>
 
 In your account settings page, you can update your account information such as email address and password. You can also set your display name, which is the name that will appear to support seekers when you join the chat. 
