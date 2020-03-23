@@ -6,7 +6,9 @@ Your centre's program administrator will provide you with the link for you to lo
 
 If you want to use messaging platform on your phone, you can download the [Riot app](https://about.riot.im/) on your phone. There is an extra step to logging in through the Riot app, however. 
 
-<img src="https://raw.githubusercontent.com/nomadic-labs/ocrcc-chatbox/master/docs/riot-login.jpg" style="max-width: 300px; margin: 0 auto;" alt="Mobile app login screen" />
+<p align="center">
+<img src="https://raw.githubusercontent.com/nomadic-labs/ocrcc-chatbox/master/docs/riot-login.jpg" width="250" alt="Mobile app login screen" />
+</p>
 
 When you get to the login screen, check the box for **Use custom server options (advanced)** and enter the URL for your centre's Matrix server. You can get this from you program administrator. 
 
