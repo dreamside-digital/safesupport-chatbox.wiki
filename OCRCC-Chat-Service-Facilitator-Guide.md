@@ -43,7 +43,7 @@ Once you're logged in, you will see support requests coming in as chat invitatio
 To accept a support request, click on the invitation and then click **Accept**.
 
 <p align="center">
-<img src="https://raw.githubusercontent.com/nomadic-labs/ocrcc-chatbox/master/docs/accept-invitation.png" width="300" alt="Accept invitation screen" />
+<img src="https://raw.githubusercontent.com/nomadic-labs/ocrcc-chatbox/master/docs/accept-invitation.png" width="400" alt="Accept invitation screen" />
 </p>
 
 The chat invitation will go out to all of the facilitators who are currently online. Once one facilitator accepts the chat invitation, the other invitations will be revoked. So if you ever get an invitation notification but then when you open the app it disappears, it's because another facilitator beat you to it. 
